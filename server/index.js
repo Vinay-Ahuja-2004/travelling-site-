@@ -61,7 +61,7 @@ const listingsRouter = require("./routes/listings");
 const bookingsRouter = require("./routes/bookings");
 const adminRouter = require("./routes/admin");
 
-app.use("/api/auth", authRouter);
+app.use("api/auth", authRouter);
 app.use("/api", listingsRouter);
 app.use("/api/bookings", bookingsRouter);
 app.use("/api/admin", adminRouter);
