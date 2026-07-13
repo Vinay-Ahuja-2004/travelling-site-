@@ -12,12 +12,7 @@ const FRONTEND_URL = process.env.FRONTEND_URL || "http://localhost:5173";
 
 const app = express();
 app.use(helmet());
-app.use(
-  cors({
-    origin: FRONTEND_URL === "*" ? "*" : [FRONTEND_URL, "http://localhost:5173", "http://127.0.0.1:5173"],
-    credentials: false,
-  })
-);
+app.use(cors());
 app.use(morgan("dev"));
 app.use(express.json({ limit: "2mb" }));
 app.use(cookieParser());
