@@ -1,0 +1,6 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Qatar Airways -->
+  <rect width="32" height="32" rx="4" fill="#5C0D8A"/>
+  <text x="16" y="18" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="8" font-weight="bold">QATAR</text>
+  <circle cx="16" cy="24" r="1.5" fill="#C8102E"/>
+</svg>

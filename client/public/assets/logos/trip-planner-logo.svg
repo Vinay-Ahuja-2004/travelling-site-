@@ -1,0 +1,6 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Simple airplane logo -->
+  <circle cx="24" cy="24" r="20" fill="#2d5aa0"/>
+  <path d="M24 8L28 16H32L30 20L36 24L30 28L32 32H28L24 40L20 32H16L18 28L12 24L18 20L16 16H20L24 8Z" fill="white"/>
+  <text x="24" y="26" text-anchor="middle" fill="#2d5aa0" font-family="Arial, sans-serif" font-size="8" font-weight="bold">TP</text>
+</svg>
